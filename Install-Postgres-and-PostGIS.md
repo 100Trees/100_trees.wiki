@@ -1,8 +1,8 @@
 # PostGIS
 PostGIS is an extension to Postgres that makes it easier to store and query spacial data. I think we should use it.
 
-# Installation
-##Install postgres and postgis.
+# Setup
+## Install postgres and postgis.
 
 #### Linux:
 ```
@@ -13,13 +13,13 @@ Hasn't been verified on a mac, [goodluck](http://postgis.net/install/).
 ```
 brew install postgresql postgis
 ```
-##Create postgres user and database.
+## Create postgres user and database.
 ```
 sudo -u postgres psql
 CREATE USER <your account username> PASSWORD 'password';  # Skip if you already have a user
 CREATE DATABASE trees with owner <your account username> ;
 ```
-##Enable PostGIS
+## Enable PostGIS
 ```
 \connect trees;
 CREATE EXTENSION postgis; # only need this first one really
